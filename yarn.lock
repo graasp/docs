@@ -4448,9 +4448,9 @@ __metadata:
   linkType: hard
 
 "@fontsource-variable/nunito@npm:^5.1.1":
-  version: 5.1.1
-  resolution: "@fontsource-variable/nunito@npm:5.1.1"
-  checksum: 10/ff9868a6b8c6aed8a75b65dda6e0957e3eb12cb4c0364bd0ef6220cfef58ff6996db864945abf89bfd21c88bad45d46d7f0cb4f5450d435b9086b5f81854fce7
+  version: 5.3.1
+  resolution: "@fontsource-variable/nunito@npm:5.3.1"
+  checksum: 10/7af467ffb453e572b17b1de932d7d4a8cc4c3b12b121e44677b43664b12c90cebdd25cb1612c14ca33fc1a0f6fc95108604451c404849e5aa1548d44256cd0af
   languageName: node
   linkType: hard
 
